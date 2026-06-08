@@ -1,0 +1,19 @@
+[08июн.2026 18:43:01.520] [SimpleBackups/INFO] [de.melanx.simplebackups.SimpleBackups/]: Backup started...
+[08июн.2026 18:43:01.562] [SimpleBackups/INFO] [de.melanx.simplebackups.SimpleBackups/]: Pre-copying C:\Users\SBB\Desktop\Майн\26.1.2 NeoForge\world to C:\Users\SBB\AppData\Local\Temp\simplebackups-precopy-4582502817381181175
+[08июн.2026 18:43:01.567] [IO-Worker-21/ERROR] [net.minecraft.world.level.storage.SavedDataStorage/]: Could not save data to player_settings.dat
+java.nio.file.AccessDeniedException: .\world\data\journeymap\player_settings.dat3718819387005519513.neoforge-tmp -> .\world\data\journeymap\player_settings.dat
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:89) ~[?:?]
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103) ~[?:?]
+	at java.base/sun.nio.fs.WindowsFileCopy.move(WindowsFileCopy.java:310) ~[?:?]
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.move(WindowsFileSystemProvider.java:287) ~[?:?]
+	at java.base/java.nio.file.Files.move(Files.java:1319) ~[?:?]
+	at TRANSFORMER/neoforge@26.1.2.74/net.neoforged.neoforge.common.IOUtilities.atomicWrite(IOUtilities.java:154) ~[neoforge-26.1.2.74-universal.jar:?]
+	at TRANSFORMER/neoforge@26.1.2.74/net.neoforged.neoforge.common.IOUtilities.writeNbtCompressed(IOUtilities.java:91) ~[neoforge-26.1.2.74-universal.jar:?]
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.storage.SavedDataStorage.tryWrite(SavedDataStorage.java:237) [minecraft-server-patched-26.1.2.74.jar:?]
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.storage.SavedDataStorage.lambda$scheduleSave$5(SavedDataStorage.java:199) [minecraft-server-patched-26.1.2.74.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) [?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090) [?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614) [?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
+[08июн.2026 18:43:01.690] [SimpleBackups/INFO] [de.melanx.simplebackups.SimpleBackups/]: Pre-copy took 128ms for 4096 Bytes
+[08июн.2026 18:43:02.238] [SimpleBackups/INFO] [de.melanx.simplebackups.SimpleBackups/]: Backup completed in 0.715s (9,0 MB | 16,6 MB)

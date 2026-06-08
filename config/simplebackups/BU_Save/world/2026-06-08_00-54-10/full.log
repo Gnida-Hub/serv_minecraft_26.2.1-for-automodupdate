@@ -1,0 +1,4 @@
+[08июн.2026 00:54:10.994] [SimpleBackups/INFO] [de.melanx.simplebackups.SimpleBackups/]: Backup started...
+[08июн.2026 00:54:11.036] [SimpleBackups/INFO] [de.melanx.simplebackups.SimpleBackups/]: Pre-copying C:\Users\SBB\Desktop\Майн\26.1.2 NeoForge\world to C:\Users\SBB\AppData\Local\Temp\simplebackups-precopy-3406019213875432057
+[08июн.2026 00:54:11.125] [SimpleBackups/INFO] [de.melanx.simplebackups.SimpleBackups/]: Pre-copy took 89ms for 4096 Bytes
+[08июн.2026 00:54:11.450] [SimpleBackups/INFO] [de.melanx.simplebackups.SimpleBackups/]: Backup completed in 0.453s (7,6 MB | 7,6 MB)
